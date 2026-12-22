@@ -1,0 +1,52 @@
+name: aurora_notes
+description: "Aurora Notes - glass notes app"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.14.3
+
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.14.0
+  flutter_riverpod: ^3.5.0
+  go_router: ^18.2.1
+  shared_preferences: ^2.5.6
+  drift: ^2.36.0
+  drift_flutter: ^0.3.1
+  path_provider: ^2.1.7
+  flutter_local_notifications: ^23.2.0
+  timezone: ^0.11.2
+  flutter_timezone: ^5.1.1
+  image_picker: ^1.2.4
+  intl: ^0.20.3
+  path: ^1.9.1
+  file_picker: ^13.6.3
+  package_info_plus: ^10.2.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  build_runner: ^2.17.2
+  drift_dev: ^2.36.0
+
+flutter:
+  uses-material-design: true
+
+  shaders:
+    - shaders/aurora.frag
+
+  assets:
+    - assets/fonts/Sora-OFL.txt
+    - assets/fonts/PlusJakartaSans-OFL.txt
+
+  fonts:
+    - family: Sora
+      fonts:
+        - asset: assets/fonts/Sora-Variable.ttf
+    - family: PlusJakartaSans
+      fonts:
+        - asset: assets/fonts/PlusJakartaSans-Variable.ttf

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Status-bar icon for reminders: a four-point aurora sparkle (white on transparent). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M12,2C12.6,7.6 16.4,11.4 22,12C16.4,12.6 12.6,16.4 12,22C11.4,16.4 7.6,12.6 2,12C7.6,11.4 11.4,7.6 12,2Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M19,2.5C19.2,4.1 19.9,4.8 21.5,5C19.9,5.2 19.2,5.9 19,7.5C18.8,5.9 18.1,5.2 16.5,5C18.1,4.8 18.8,4.1 19,2.5Z" />
+</vector>
