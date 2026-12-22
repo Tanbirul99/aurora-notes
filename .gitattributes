@@ -1,0 +1,3 @@
+# Compiled output of the drift package, only used by the browser preview.
+# Keeps it out of GitHub's language stats.
+web/drift_worker.js linguist-vendored
